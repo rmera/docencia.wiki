@@ -50,4 +50,4 @@ Felices calculos!
 3. https://www.youtube.com/watch?v=9TDjifpGj-k
 
 ## 
- **Pd.** El estimado basado en este metodo es mas o menos crudo. Para el porcentaje de hospitalizacion, simplemente tome la cantidad de hospitalizados actuales y la cantidad de casos activos actuales en Alemania.
+ **Pd.** El estimado basado en este metodo es mas o menos crudo. Para el porcentaje de hospitalizacion, simplemente tome la cantidad de hospitalizados actuales y la cantidad de casos activos actuales en Alemania. Como todo el material de esta wiki, el objetivo es ensenar, no entregar predicciones.
