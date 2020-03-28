@@ -43,3 +43,5 @@ No se preocupen, no tienen que hacer el calculo ustedes mismos. Aca puse un prog
 [http://raul.0x0f.space:8080](http://raul.0x0f.space:8080)
 
 Felices calculos!
+
+Pd. Este es un estimado mas o menos crudo. Para el porcentaje de hospitalizacion, simplemente tome la cantidad de hospitalizados actuales y la cantidad de casos activos actuales en Alemania.
