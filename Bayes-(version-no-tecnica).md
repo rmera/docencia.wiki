@@ -20,14 +20,14 @@ verde es de 21 entre 44 (21/44 = 0.48 = 48%). En lenguaje estadistico, esas tres
 
 Si sabemos de que bolsita estamos sacando el dulce, la probabilidad de sacar uno de un color dado, cambia! por ejemplo, si sabemos que estamos sacando de la bolsita 3, la probabilidad de sacar un dulce rojo es de 5 entre 9 (5/9 = 0.56 = 56%), bastante mas alta que el 34% si no sabemos de que bolsita se trata.
 
-### Probabilidad condicional
+## Probabilidad condicional
 La probabilidad de la que hablamos en el parrafo anterior, es decir, la probabilidad de sacar un dulce rojo **si sabemos** que estamos sacando de la bolsa 3, se llama *probabilidad condicional*. Es la probabilidad de que algo ocurra *con la condicion* de que otra cosa ya haya ocurrido (en este caso, con la condicion de que hayamos seleccionado la bolsa 3).  En lenguaje estadistico, la probabilidad de que *algo* ocurra si es que una condicion se cumple se escribe
 
 * P(algo|condicion)
 
 Por ejemplo, la probabilidad de sacar un dulce rojo si sabemos que sacamos de la bolsa 3 se podria escribir **P(rojo|bolsa3)**. Esa forma de escribir la probabilidad condicional es importante, por que nos permite ahorrar mucho espacio, y la vamos a usar mas abajo. Detente un poco en esta seccion para asegurarte de que la recuerdas!
 
-### El teorema de Bayes
+## El teorema de Bayes
 
 Como vimos, la probabilidad condicional es muy facil de calcular en el caso anterior. Pero que pasa si queremos calcular la probabilidad opuesta? Es decir, sacamos un dulce de una bolsa cualquiera, y el dulce resulta ser azul. Sabiendo esto, cual es la probabilidad de que hayamos sacado de la bolsa 3? Es decir, cual es la probabilidad de haber elegido la bolsa 3 *con la condicion* de que el dulce que obtuvimos sea azul? O en lenguaje estadistico: **P(bolsa3|azul)**.  Aca la cosa se complica un poco. 
 
@@ -48,14 +48,16 @@ El teorema de Bayes nos permite calcular una probabilidad condicional, si es que
 
 Entonces, tenemos todo! Reemplacemos los valores en la formula, y hagamos el calculo.
 
-![f1](https://chart.apis.google.com/chart?cht=tx&chl=P(bolsa2|azul)=\frac{0.33*0.33}{0.18)}= 0.6 = 60%)
+![f1](https://chart.apis.google.com/chart?cht=tx&chl=P(bolsa2|azul)=\frac{0.33*0.33}{0.18}=0.6=60%)
 
 Si sacamos un dulce azul, la probabilidad de que viniera de la bolsa 2 es de 0.6, o de un 60%. Esto calza con nuestra intuicion de **P(bolsa2|azul) = P(bolsa3|azul)**.
 
-### Discusion
+## Discusion
 
 El teorema de Bayes es muy practico, no es un "problema de libro de matematicas". Nos permite estimar, hacernos una idea racional sobre el mundo y, por tanto, tomar decisiones racionales. La forma en que normalmente se comprende el teorema de Bayes es que, tenemos una idea preeliminar (o *a priori*) de cual es la probabilidad de que algo suceda, y luego de obtener datos que no teniamos, usamos estos datos para "actualizar" nuestra idea. En el caso del ejemplo, nuestra idea *a priori* o preeliminar era que es igualmente probable elegir cualquiera de las 3 bolsitas (porlo que la probabilidad de haber elegido la bolsa dos era de 1 entre 3, 1/3 = 0.33 = 33%). Pero una vez que sacamos el dulce, y vemos que es azul, utilizamos este dato para actualizar nuestra idea, llegando a la conclusion de que la probabilidad de haber elegido la bolsa azul es de  0.6, o 60%.
 
-Algunas aplicaciones posibles:
+### Algunas aplicaciones posibles:
 
-* La probabilidad 
+####
+ Una aplicacion muy interesante es saber si algo que nos dicen los medios o las autoridades (que corresponderia a nuestra idea previa, o *a priori*, en nuestro ejemplo anterior, a **P(bolsa2)**) es cierto o falso, considerando los datos que hemos obtenido, y que sabemos que son ciertos (en nuestro ejemplo, sabemos que sacamos un dulce azul).  
+
