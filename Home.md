@@ -11,7 +11,8 @@ La falta de tildes es porque mi teclado esta en ingles.
 
 ## Estadistica
  1. Para que queremos estadistica? (intro)
- 2. [Teorema de Bayes y una aplicacion simple](https://github.com/rmera/docencia/wiki/Bayes).
+ 3. [Teorema de Bayes](https://github.com/rmera/docencia/wiki/Bayes_no_tecnica) (para publico general)
+ 2. [Teorema de Bayes y una aplicacion simple](https://github.com/rmera/docencia/wiki/Bayes) (para estudiantes de ciencia).
 
 ## Programacion
  1. Programacion para ciencia: Automatizando tareas
