@@ -36,8 +36,26 @@ Como vimos, la probabilidad condicional es muy facil de calcular en el caso ante
 * Tambien podemos decirque es mas probable que la bolsa de donde salio el dulce azul sea las 2 que la 3 (porque hay mas dulces azules en la bolsa 2). **P(bolsa2|azul) > P(bolsa3|azul)**.
 
 Calcular el numero exacto de la probabilidad parece mas dificil! Bueno, aca es donde entra el teorema de Bayes. 
-El teorema de Bayes nos permite calcular una probabilidad condicional, si es que conocamos la probabilidad condicional *opuesta* Es decir, nos permite saber la **P(bolsa2|azul)** si conocemos **P(azul|bolsa2)** Esta ultima es muy facil de obtener, como ya vimos. Entonces, veamos la formula del teorema de Bayes. Sin asustarse! vamos a explicar cada parte:
+El teorema de Bayes nos permite calcular una probabilidad condicional, si es que conocamos la probabilidad condicional *opuesta* Es decir, nos permite saber la **P(bolsa2|azul)** si conocemos **P(azul|bolsa2)** Esta ultima es muy facil de obtener, como ya vimos. Entonces, veamos la formula del teorema de Bayes, especificamente para nuestro problema. Sin asustarse! vamos a explicar cada parte:
 
-* 
+![f1](https://chart.apis.google.com/chart?cht=tx&chl=P(bolsa2|azul)=\frac{P(azul|bolsa2)P(bolsa2)}{P(azul)})
 
+* Ya sabemos lo que significa buena parte de la formula.   **P(bolsa2|azul)** es lo que queremos calcular y **P(azul|bolsa2)** es un dato conocido (0.33 o 33%. Entiendes por que?).  
 
+* **P(bolsa2)** es lo que se llama probabilidad *a priori*. Es la probabilidad de sacar elegir la bolsa 2 *en general*, antes de tener ningun dato sobre el color del dulce que sacamos. En este caso, el valor para esta probabilidad es simplemente 1 entre 3 (1/3 = 0.33 = 33%), porque si no sabemos nada mas, no hay ninguna razon para pensar que una bolsa es mas probable que la otra.
+
+* P(azul) Es simplemente la probabilidad de sacar un dulce azul, independiente de la bolsa (o, que es lo mismo, sin saber de que bolsa viene). Eso lo calculamos al principio de este articulo, cierto? es 8 entre 44 (8/44 = 0.18 = 18%).  
+
+Entonces, tenemos todo! Reemplacemos los valores en la formula, y hagamos el calculo.
+
+![f1](https://chart.apis.google.com/chart?cht=tx&chl=P(bolsa2|azul)=\frac{0.33*0.33}{0.18)}= 0.6 = 60%)
+
+Si sacamos un dulce azul, la probabilidad de que viniera de la bolsa 2 es de 0.6, o de un 60%. Esto calza con nuestra intuicion de **P(bolsa2|azul) = P(bolsa3|azul)**.
+
+### Discusion
+
+El teorema de Bayes es muy practico, no es un "problema de libro de matematicas". Nos permite estimar, hacernos una idea racional sobre el mundo y, por tanto, tomar decisiones racionales. La forma en que normalmente se comprende el teorema de Bayes es que, tenemos una idea preeliminar (o *a priori*) de cual es la probabilidad de que algo suceda, y luego de obtener datos que no teniamos, usamos estos datos para "actualizar" nuestra idea. En el caso del ejemplo, nuestra idea *a priori* o preeliminar era que es igualmente probable elegir cualquiera de las 3 bolsitas (porlo que la probabilidad de haber elegido la bolsa dos era de 1 entre 3, 1/3 = 0.33 = 33%). Pero una vez que sacamos el dulce, y vemos que es azul, utilizamos este dato para actualizar nuestra idea, llegando a la conclusion de que la probabilidad de haber elegido la bolsa azul es de  0.6, o 60%.
+
+Algunas aplicaciones posibles:
+
+* La probabilidad 
