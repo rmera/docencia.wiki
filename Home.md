@@ -15,9 +15,11 @@ La falta de tildes es porque mi teclado esta en ingles.
  2. [Teorema de Bayes y una aplicacion simple](https://github.com/rmera/docencia/wiki/Bayes) (para estudiantes de ciencia).
 
 ## Programacion
- 1. Programacion para ciencia: Automatizando tareas
- 2. Apuntes sobre programacion cientifica en Python
- 3. Apuntes sobre programacion cientifica en Go.
 
+### Introduccion general
+ 1. Programacion para ciencia: Automatizando tareas
+ 2. Automatizando el proceso de archivos de texto con AWK
+
+##
 **Todo el contenido de esta wiki está bajo una [Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/)**
 
