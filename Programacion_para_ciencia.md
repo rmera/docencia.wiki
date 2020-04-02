@@ -20,3 +20,4 @@ Distintas personas han escrito distintos "traductores" (compiladores/interpretes
 
 En este articulo vamos a estudiar un lenguaje de programacion de alto nivel, y muy simple llamado [AWK](https://en.wikipedia.org/wiki/AWK) (por las iniciales de sus creadores). La razon es que es un lenguaje pequeno, por lo que podemos aprender un buen porcentaje de el en poco espacio, y porque esta hecho para automatizar algo que casi todos tenemos que hacer alguna vez:  Procesar archivos de texto.
 
+[Vamos a aprender AWK!](https://github.com/rmera/docencia/wiki/Programacion_basica_awk)
