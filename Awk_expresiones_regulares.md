@@ -1,5 +1,7 @@
 # Expresiones regulares en AWK
 
+* Nota: En realidad, lo que aparece en este capitulo es valido no solamente para AWK sino para varias otras herramientas (como el editor Geany, que corre en Windows, MacOS y Linux) y varios lenguajes de programacion, incluyendo Perl, Python, Go (probablemente casi cualquier otro)
+
 En este capitulo asumo que acaban de leer [el capitulo anterior](https://github.com/rmera/docencia/wiki/Programacion_basica_awk) o que tienen una idea de lo que son las expresiones regulares (o, regex).
 
 En pocas palabras, son "patrones" que calzan con varios textos distintos.
