@@ -30,9 +30,10 @@ Imprimira todas las lineas del archivo en cuestion. Para lograr que AWK ejecute 
 
 Por supuesto, ese no es un programa muy util. Un programa en AWK un poco menos simple, pero mas util tiene la siguiente estructura:
 
-**patron** {**accion**}
+**patron1** {**accion1**};**patron2** {**accion2**} 
 
-Para cada linea de nuestro archivo, AWK evaluara si el **patron** se cumple. En ese caso, realizara la **accion**.
+
+Para cada linea de nuestro archivo, AWK evaluara si el **patron1** se cumple. En ese caso, realizara la **accion1**. Luego, AWK evaluara si **patron2** se cumple. En ese caso, realizara **accion2** Podemos definir tantos pares accion - patron como queramos. Tambien podemos definir una accion vacia, sin patron, como en el ejemplo anteiror (en el que todo el programa es la accion '{print}'. Una accion sin patron se realiza en todas las lineas.
 
 Consideremos el problema del primer ejemplo. Un archivo que contiene una secuencia de aminoacidos en cada linea, y contiene 500 lineas de interes en total. Queremos imprimr las secuencias que contentan la subsecuencia *AAEGGEAAH*. Una solucion probablemente aceptable (aunque no optima), la entrega el siguiente programa en AWK:
 
@@ -46,7 +47,7 @@ Que ejecutariamos asi:
 awk '/AAEGGEAAH/ {print NR, $0}' secuencias.fasta
 `
 
-En este caso el **patron** es encontrar la secuencia de texto *AAEGGEAAH* en la linea. Si el patron se cumple, la accion es imprimir el numero de linea (NR) y la linea completa $0.
+En este caso el **patron** es encontrar la secuencia de texto *AAEGGEAAH* en la linea (las barras inclinadas al rededor de un texto indican que el patron es cierto si el texto se encuentra en la linea). Si el patron se cumple, la accion es imprimir el numero de linea (NR) y la linea completa $0.
 
 Aca observamos el primer uso de variables. Las variables son "cajitas" con nombre que contienen un valor. 
 
@@ -72,10 +73,53 @@ Pusto que los apellidos y el nombre ocupan los 3 primeros campos, las variables 
 
 Pese a que AWK define ciertas variables, eso no nos limita. En nuestros programas, podemos modificar el valor de variables pre-definidas por AWK, o definir las nuestras propias.
 
+Recuerdan que dijimos que la solucion al problema 1 que planteamos antes no era optima? La razon es que imprime el numero de la linea en el archivo inicial, y luego la secuencia, pero no imprime la informacion de la secuencia en formato FASTA. En el formato FASTA, cada secuencia se anota (basicamente) de esta forma:
 
+```
+>informacion de la secuencia
+AFFLWHHEIFHASQYCLGGGHEDRP
+```
 
+(por supuesto, para las proteinas, las secuencias tienden a ser mas largas).
+Nuestro programa anterior en awk no escribia la primera linea, la que comienza en ">". Escribamos un programa, algo mas complejo, que si lo hace:
 
+```
+awk '/AAEGGEAAH/ {print ANTERIOR,"\n", $0}; {ANTERIOR=$0}' secuencias.fasta
+```
 
+Es un poco dificil descifrar lo que hace este programa, porque involucra algo nuevo: Una variable definida por nosotros, que no estaba pre-definida por AWK. (ademas, este es el primer programa en el que definimos mas de una accion!)
+
+OK, veaoms el programa. Tiene dos patrones. El primero es */AAEGGEAAH/* Como vimos, las barras "/" al rededor del texto indican que el patron se cumple si la linea actual contiene ese texto. En ese caso, el programa va a imprimir dos cosas: Primero, una variable llamada "ANTERIOR", luego el texto "\n" y finalmente, la linea actual ($0).  
+
+El texto "\n" no es mas que el boton  **enter** o cambio de linea. 
+
+Que valor contiene la variable ANTERIOR?. Esa variable la definimos en la siguiente accion. La siguiente accion no tiene ningun patron, por lo que se ejecuta para todas las lineas. Lo unico que hace es definir la variable ANTERIOR como el texto de la linea actual. 
+
+Aca biene lo complicado. AWK ejecuta las acciones en el orden que nosotros se las damos. Ppor lo que si analiza un archivo que tiene este texto:
+
+```
+>primera 
+ AAAAGRTYAAEGGEAAHHHEG
+```
+
+En la primera linea, el patron */AAEGGEAAH/* no se cumple, por lo que AWK **no** realiza la accion {print ANTERIOR,"\n", $0}. Sin embargo, la siguiente accion no tiene patron asociado, por lo que se realiza siempre. Esto significa que desde ahora, la variable ANTERIOR tiene el siguiente valor: ">primera" (el contenido de la line actual). 
+
+En la segunda linea, el patron  */AAEGGEAAH/* *si* se cumple, por lo que AWK realiza la accion:
+
+```
+{print ANTERIOR,"\n", $0}
+```
+
+Que valor tiene ANTERIOR? El ultimo que le asignamos, es decir ">primera", por lo que awk imprime ">primera", cambio de linea, y la linea actual. Es decir, AWK imprime:
+
+```
+>primera 
+ AAAAGRTYAAEGGEAAHHHEG
+```
+
+Una vez que esta accion se ejecuta, se vuelve a ejecutar la accion *ANTERIOR=$0*, por lo que el valor de ANTERIOR cambia, y pasa a ser "AAAAGRTYAAEGGEAAHHHEG". Eso no importa, porque ya no vamos a imprimrla por ahora.
+
+El tema de las variables es un poco complejo. Piensenlo un rato.
 
 
 
