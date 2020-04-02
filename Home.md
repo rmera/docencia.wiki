@@ -16,9 +16,9 @@ La falta de tildes es porque mi teclado esta en ingles.
 
 ## Programacion
 
-### Introduccion general
- 1. Programacion para ciencia: Automatizando tareas
- 2. Automatizando el proceso de archivos de texto con AWK
+ 1. [Programacion para ciencia: Automatizando tareas](https://github.com/rmera/docencia/wiki/Programacion_para_ciencia)
+ 2. [Automatizando el proceso de archivos de texto con AWK](https://github.com/rmera/docencia/wiki/Programacion_basica_awk)
+      * [Expresiones regulares en AWK](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
 
 ##
 **Todo el contenido de esta wiki está bajo una [Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/)**
