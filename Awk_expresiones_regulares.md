@@ -25,7 +25,7 @@ Vamos por parte.
 * El "\\" antes del signo mas es necesario porque el signo mas tiene un significado en las expresiones regulares (espoilers: significa que el caracter o expresion anterior debe repetirse una o mas veces). Debido a esto, tenemos que agregar el "\" adelante para indicar que nos referimos al caracter "+" textual, no al significado que tiene ese caracter en el lenguaje de expersiones regulares. Esto es necesario si queremos referirnos a cualquier caracter que tenga un significado en las regex (como,"}",")","*" etc).
 
 * El [0-9] es un patron que calza con cualquier caracter entre los dos que aparecen. Asi, [a-z] es cualquier letra minuscula, [A-Z] es cualquier letra mayuscula. En los corchetes uno puede dar un rango, como 0-9, o dar especificamente los caracteres que se aceptan. Por ejemplo, [01] calza solamente con los caracteres 0 y 1. 
-[0-9] es equivalente a [0123456789].
+[0-9] es equivalente a [0123456789]. Cuando al principio se le agrega "^" dentro del corchete, el significado pasa a ser "cualquier cosa menos lo que esta entre los corchetes". Por ejemplo, [^0-9] calza con cualquier no-digito. [^A-Z] calza con cualquier cosa que no sea una letra mayuscula y [^234] calza con cualquier caracter *menos* 2, 3 o 4.
 
 * El {9} indica que el patron anterior (en este caso, [0-9]) debe aparecer exactamente 9 veces. Uno puede usar el *cuantificador* "{}" de varias formas: {3,5} significa que el patron anterior debe aparecer entre 3 y 5 veces. {2,} significa que el patron anterior debe aparecer dos veces o mas y {,6} que debe aparecer entre 0 y 6 veces. Por supuesto, podemos reemplazar los numeros que use en los ejemplos por otros cualesquiera.
 
@@ -47,6 +47,10 @@ Solo calzara con las lineas que *comiencen* con un numero telefonico chileno
 
 Solo calzara con las lineas que *terminen* con un numero de telefono chileno.
 
+Y **Listo** Eso es lo basico que uno necesita para el uso comun de expresiones regulares. Seguramente algunos gurues de las regex van a sufrir un infarto por lo que acabo de escribir, pero es cierto en mi experiencia. De hecho, yo mismo no me se algunas de estas cosas de memoria, tipicamente las busco cuando las necesito (por ejemplo, desde ahora en adelante las voy a buscar aqui mismo!)
+
+Lo que viene es no esencial, pero es comodo, y es bueno tenerlo como referencia.
+
 ## Cuantificadores abreviados
 
 Vimos ya el principal cuantificador {}. En realidad es todo lo que necesitamos, pero a veces conviene usar cuantificadores abreviados:
@@ -54,4 +58,12 @@ Vimos ya el principal cuantificador {}. En realidad es todo lo que necesitamos, 
 * \+  Indica que el patron anterior debe ocurrir una o mas veces. Es equivalente a {1,}
 * \*  Indica que el patron anterior debe ocurrir cero o mas veces.
 
-##
+
+
+## Algunos "atajos".
+
+
+* \d Calza con cualquier digito. Equivale a [0-9]
+* \D Calza con cualquier *no* digito
+* \s Calza con cualquier cantidad de espacios en blanco, tabuladores o similares.
+
