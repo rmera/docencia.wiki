@@ -1,6 +1,5 @@
 # Maniuplando archivos de texto con AWK.
 
-## Por que AWK
 Imaginemos que tenemos una tarea que involucra archivos de texto, y que es simple, pero larga y tediosa. Por ahora, mis ejemplos pueden ser poco realistas, pero a medida que vemos algunas caracteristicas mas avanzadas de AWK, vamos a ir complicando nuestras tareas tambien.
 
 1. Tenemos un grupo de 500 secuencias de proteina en formato FASTA. Sabemos que 200 de estas secuencias contienen la subsecuencia AAEGGEAAH, necesitamos encontrarlas y ponerlas en un nuevo archivo.
@@ -60,8 +59,10 @@ Considerando la informacion del parrafo anterior, es facil crear un programa en 
 El siguiente programa en AWK imprimira solamente las lineas de aquellos estudiantes con promedio menor o igual a 4.0.
 
 `
-($4+$5+$6)/3 <= 4.0 {print $0, ($4+$5+$6)/3}
+awk '($4+$5+$6)/3 <= 4.0 {print $0, ($4+$5+$6)/3}' notas.dat
 `
+
+Notese que incluyo el comando completo. El programa *per se* es solamente la parte entre comillas.
 
 **Que hace este programa?**
 
@@ -121,5 +122,78 @@ Una vez que esta accion se ejecuta, se vuelve a ejecutar la accion *ANTERIOR=$0*
 
 El tema de las variables es un poco complejo. Piensenlo un rato.
 
+### Patrones especiales
+
+Como vimos, los proramas (simples) en AWK son conjuntos de pares patron-accion. En cada linea del archivo que estamos procesando, se analiza se el patron se cumple. Si es que esto es asi, la accion se ejecuta.
+
+Existen algunos patrones especiales. Vamos a ver dos:
+
+#### BEGIN
+BEGIN es un patron que se cumple al principio del archivo, antes de leer la primera linea. Es util para realizar acciones que queremos ejecutar solamente una vez, al comienzo.
+Por ejemplo, en el problema 2, en el que procesamos un archivo con notas para aislar solamente a los estudiantes con promedio menor o igual a 4. Podemos agregar el patron BEGIN al programa para ponerle un titulo al nuevo archivo que vamos a generar:
+
+`
+awk 'BEGIN {print "Estudiantes que requieren apoyo especial\n" } ($4+$5+$6)/3 <= 4.0 {print $0, ($4+$5+$6)/3}' notas.dat
+`
+La accion despues de BEGIN solamente se ejecutara una vez, al inicio. 
+
+#### END
+END es un patron similar a BEGIN, pero que se cumple al terminar el archivo, despues de leer la ultima linea.
+
+### Cambiando de separador, y otras variables pre-definidas.
+
+Que ocurre si los distintos campos de nuestro archivo de texto no estan separados por espacios?
+Por ejemplo, en nuestro problema 2, en lugar de espacios, podriams tener los nombres y notas separados por comas. En ese caso, cada linea del archivo seria:
+
+nomber,apellido,nota1,nota2,nota3
+
+No hay problema! Solamente necesitamos cambiarla variable "FS" (*field separator*, separador de campos) que por defecto es " " por ",". Esto lo podemos hacer al inicio del archivo, cuando se cumple el patron BEGIN. Un programa modificado para resolver elproblema 2 en un archivo separado por comas seria:
+
+```
+awk 'BEGIN {FS=","};($4+$5+$6)/3 <= 4.0 {print $0, ($4+$5+$6)/3}' notas_coma.dat
+```
+
+Otras variables pre-definidas interesantes:
+
+* NF (*number of fields*, numero de campos) contiene el numero de campos en la linea actual
+* NR (*number of records*, numero de registros) contiene el numero de lineas leidas hasta ahora
 
 
+### Funciones
+
+Una funcion es similar a una funcion matematica. Es una entidad (o sea, "algo") a lo que le entregamos un valor, y nos devuelve otro. En el caso de los programas computacionales, una funcion, ademas de devolver un valor (o, en vez de devolver un valor) puede llevar a cabo una accion.
+
+En AWK podemos definir nuestras propias funciones, o usar funciones pre-definidas. En este tutorial no voy a hablar sobre definir fuciones, y solamente voy a tratar una funcion pre-definida que me parece importante.
+
+* gsub("texto-a-buscar","texto-a-reemplazar")
+
+Esta funcion reemplaza todas las occurrencias del texto "texto-a-buscar" en $0 (la linea actual) por "texto-a-reemplazar". Es basicamente el "buscar y reemplazar" de AWK.   Como vamos a ver en la seccion siguiente, puede hacer bastante mas cosas que lo que normalmente se hace con "buscar y reemplazar". Por ahora, veamos un ejemplo simple.
+
+Imaginemos que, en nuestro ejemplo de las notas, en lugar de nuestra tarea anterior, queremos agregar un asterisco (*) al principio de las lineas que correspondan a estudiantes de apellido "Alvarez". El codigo seria el siguiente:
+
+```
+awk '{gsub("Alvarez","*Alvarez")}; {print}' notas.dat
+```
+
+## Proceso avanzado de texto.
+
+Tengo que confesarles algo. En el ejemplo:
+
+```
+/AAEGGEAAH/ {print NR, $0}
+```
+
+Les dije que el patron encerrado en "/" se cumplia si el texto encerrado entre las dos "/" estaba en la linea.
+esto no es exactaente cierto.  La razon es que no necesariamente tenemos que poner el texto *exacto* que queremos ver si se encuentra en la linea! Podemos utilizar "patrones" que calzan con varios textos distintos. Por ejemplo:
+
+* Podemos buscar si la linea contine un texto que contenga "@" despues un texto cualquier, y terminara en .cl (ese patron se cumliria en todas las lineas que contuvieran direcciones de e-mail en servidores chilenos (como usach.cl, uchile.cl).
+
+* Podemos buscar si la linea contiene los caracteres "+56" y 9 digitos seguidos mas (este patron se cumpliria en lineas que contuvieran numeros telefonicos chilenos.
+
+* Podemos buscar si la linea contiene una secuencia de los siguientes aminoacidos: Dos Histidinas, una glicina o bien una alanina y tres cisteinas.  Ese patron se cumpliria en lineas que contuvieran las secuencias "HHACCC" o "HHGCCC".
+
+Como se hace esto? Utilizando expresiones regulares. El uso basico de expresiones regulares (que es todo lo que uno generalmente necesita) es bastante sencillo, y muchas veces resulta util. Ademas de AWK, pueden usarse para buscar texto en algunos editores (Geany, un editor gratuito que funciona en Windows, Linux y MacOS, por ejemplo) y en varios otros lenguajes y herramientas.
+
+Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no quede tan larga.
+
+[Continua](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
