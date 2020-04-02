@@ -137,6 +137,7 @@ Por ejemplo, en el problema 2, en el que procesamos un archivo con notas para ai
 `
 awk 'BEGIN {print "Estudiantes que requieren apoyo especial\n" } ($4+$5+$6)/3 <= 4.0 {print $0, ($4+$5+$6)/3}' notas.dat
 `
+
 La accion despues de BEGIN solamente se ejecutara una vez, al inicio. 
 
 #### END
