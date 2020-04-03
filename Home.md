@@ -20,5 +20,7 @@ La falta de tildes y similares es porque mi teclado esta en ingles.
       * [Expresiones regulares en AWK](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
 
 ##
+Copyright (c) Raul Mera A.
+
 **Todo el contenido de esta wiki está bajo una [Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/)**
 
