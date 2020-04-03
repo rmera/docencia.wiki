@@ -199,4 +199,12 @@ Como se hace esto? Utilizando expresiones regulares. El uso basico de expresione
 
 Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no quede tan larga.
 
-[Continua](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+# [Continuar leyendo](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+
+
+## Recursos adicionales
+Lamentablemente, estos libros estan (o, al menos, yo los encontre) solamente en ingles.
+
+* [El principal libro sobre AWK, por sus creadores](https://9p.io/cm/cs/awkbook/index.html)
+* [Otro buen libro (o, eso entiendo) y gratuito](https://www.gnu.org/software/gawk/manual)
+* [Otro libro gratuito (ignoro que tan bueno es)](https://en.wikibooks.org/wiki/AWK)
