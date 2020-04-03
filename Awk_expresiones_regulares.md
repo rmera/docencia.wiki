@@ -68,4 +68,4 @@ Vimos ya el principal cuantificador {}. En realidad es todo lo que necesitamos, 
 * \d Calza con cualquier digito. Equivale a [0-9]
 * \D Calza con cualquier *no* digito
 * \s Calza con cualquier cantidad de espacios en blanco, tabuladores o similares.
-
+*  **.** Cualquier simbolo salvo el salto de linea
