@@ -199,7 +199,32 @@ Como se hace esto? Utilizando expresiones regulares. El uso basico de expresione
 
 Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no quede tan larga.
 
-# [Continuar leyendo](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+## [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+
+## Aplicaciones de Expresiones regulares en AWK
+
+### Eliminando correos electronicos de un documento (o de varios documentos!)
+
+Imaginemos que tenemos un documento con informacion de, digamos, 500 personas cada uno, que debe subirse a internet. En general, para evitar el spam, es buena idea no poner direcciones de correo electronico en internet, salvo que sea estrictamente necesario. Necesario. Utilicemos la funcion **gsub** para eliminar las direcciones e correo de los distintos archivos. Una expresion regular que deberia funcionar es:
+
+```
+.+@.+\.[]{1-3}
+```
+
+Como toda buena expresion regular, se ve incomprensible, pero en realidad no lo es tanto. Si recuerdan, el punto simboliza cualquier caracter. El signo + que lo sigue, indica que este caracter (cualquier) debe repetirse al menos una vez (aunque pocos, hay nombre de usuario de email con solo una letra!). Despues de esta parte, que corresponde al nombre de usuario, debe venir un signo "@". Finalmente, nuevamente cualquier caracter 1 o mas veces (notese que .+ significa "cualquier caracter" "lo anterior se repite 1 o mas veces", es decir, no necesariamente es el mismo caracter el que tiene que repetirse varias veces). Finalmente, tenemos un punto (precedido de "\\" para indicar que nos referimos al caracter ".", y no a "cualquier caracter") seguido de tres caracteres cualquiera.
+
+Esta expresion regular es aceptable para detectar direcciones de email, pero tiene algunos problemas. 
+
+1. Acepta cualquier combinacion de caracteres como nombre de usuario. Que yo sepa, los nombres de usuario solo pueden contener letras, numeros, puntos y guiones ("-" y "_").
+2. Lo mismo para el servidor (lo que viene detras de la arroba) y las tres letras finales.
+
+Usemos la expresion regular junto con **gsub()** para buscar y reemplazar correos en un archivo:
+
+```
+awk '{gsub(".+@.+\.[]{1-3}","RETIRADO")}{print $0}' archivo1.txt archivo2.txt archivo3.txt
+```
+
+Ese programa reemplaza direcciones de correos por la palabra "RETIRADO" en todas las lineas (debido a las limitaciones de la regex que comentamos, es posible que reemplace texto que no corresponde realmente a una direccion de correo). 
 
 
 ## Recursos adicionales
