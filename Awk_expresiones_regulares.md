@@ -54,7 +54,7 @@ Solo calzara con las lineas que *terminen* con un numero de telefono chileno.
 Y **Listo** Eso es lo basico que uno necesita para el uso comun de expresiones regulares. Seguramente algunos gurues de las regex van a sufrir un infarto por lo que acabo de escribir, pero es cierto en mi experiencia. De hecho, yo mismo no me se algunas de estas cosas de memoria, tipicamente las busco cuando las necesito (por ejemplo, desde ahora en adelante las voy a buscar aqui mismo!)
 
 Lo que viene es no esencial, pero es comodo, y es bueno tenerlo como referencia. Dale una mirada breve y puedes
-[seguir con el uso de regexes en AWK](https://github.com/rmera/docencia/wiki/Programacion_basica_awk#regex-awk)
+[seguir con el uso de regexes en AWK](https://github.com/rmera/docencia/wiki/Programacion_basica_awk#aplicaciones-de-expresiones-regulares-en-awk-)
 
 ## Cuantificadores abreviados
 
