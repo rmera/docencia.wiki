@@ -199,7 +199,7 @@ Como se hace esto? Utilizando expresiones regulares. El uso basico de expresione
 
 Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no quede tan larga.
 
-### [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+### [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/expresiones_regulares)
 
 
 ### Aplicaciones de Expresiones regulares en AWK
