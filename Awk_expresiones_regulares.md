@@ -69,3 +69,8 @@ Vimos ya el principal cuantificador {}. En realidad es todo lo que necesitamos, 
 * \D Calza con cualquier *no* digito
 * \s Calza con cualquier cantidad de espacios en blanco, tabuladores o similares.
 *  **.** Cualquier simbolo salvo el salto de linea
+
+
+## Un "torpedo" para expresiones regulares.
+
+Una vez que entienden como funcionan las regex, no necesitan memorizar nada, o casi nada. Bajen [este torpedo](https://github.com/rmera/docencia/raw/master/awk/regexcheatsheetRMera.pdf) (en ingles, pero las explicaciones son muy breves) y peguenlo en la pared detras del computador :-)
