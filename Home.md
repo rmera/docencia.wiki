@@ -3,8 +3,9 @@ Esta es la Wiki de docencia del Profesor [Raul Mera A.](https://quimicaybiologia
 Espero ir agregando contenido para estudiantes de Quimica, Bioquimica y similares.
 El principal objetivo que tiene es complementar el resto de las iniciativas de la Universidad para lidiar con la cuarentena y medidas similares que nos ha impuesto la COVID19. En este caso, para darles temas complementarios para aprender cuando esten aburridas/os :-)
 
-Disculpen desde ya cualquier error en los contenidos, algunos de los temas pueden ser cosas que yo mismo estoy aprendiendo. 
-La falta de tildes y similares es porque mi teclado esta en ingles. Los errores de tipeo son porque soy yo.
+* Disculpen desde ya cualquier error en los contenidos, algunos de los temas pueden ser cosas que yo mismo estoy aprendiendo.
+* En algunos casos, he tenido que hacer un balance entre rigurosidad y simplicidad. En general, he preferido arriesgarme a errar hacia la simplicidad.  
+* La falta de tildes y similares se debe a que mi teclado esta en ingles. Los errores de tipeo se deben a mi.
 
 # Contenidos
 
