@@ -199,14 +199,12 @@ Como se hace esto? Utilizando expresiones regulares. El uso basico de expresione
 
 Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no quede tan larga.
 
-## [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+### [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
 
 
-## Aplicaciones de Expresiones regulares en AWK
+### Aplicaciones de Expresiones regulares en AWK [\*](#regex-awk)
 
-[](#regex-awk)
-
-### Eliminando correos electronicos de un documento (o de varios documentos!)
+#### Eliminando correos electronicos de un documento (o de varios documentos!)
 
 Imaginemos que tenemos un documento con informacion de, digamos, 500 personas cada uno, que debe subirse a internet. En general, para evitar el spam, es buena idea no poner direcciones de correo electronico en internet, salvo que sea estrictamente necesario. Necesario. Utilicemos la funcion **gsub** para eliminar las direcciones e correo de los distintos archivos. Una expresion regular que deberia funcionar es:
 
