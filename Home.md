@@ -18,7 +18,7 @@ El principal objetivo que tiene es complementar el resto de las iniciativas de l
 
  1. [Programacion para ciencia: Automatizando tareas](https://github.com/rmera/docencia/wiki/Programacion_para_ciencia)
  2. [Automatizando el proceso de archivos de texto con AWK](https://github.com/rmera/docencia/wiki/Programacion_basica_awk)
-      * [Expresiones regulares en AWK](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
+      * [Expresiones regulares en AWK](https://github.com/rmera/docencia/wiki/expresiones_regulares)
 
 ##
 Copyright (c) Raul Mera A.
