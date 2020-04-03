@@ -1,4 +1,4 @@
-Esta es la Wiki de docencia del Profesor [Raul Mera A.](https://quimicaybiologia.usach.cl/academico/mera-adasme-raul/crear-persona), de la [Facultad de Quimica y Biologia](https://quimicaybiologia.usach.cl/) de la Universiad de Santiado de Chile.
+Esta es la Wiki de docencia del Profesor [Raul Mera A.](https://quimicaybiologia.usach.cl/academico/mera-adasme-raul/crear-persona), de la [Facultad de Quimica y Biologia](https://quimicaybiologia.usach.cl/) de la Universidad de Santiago de Chile.
 
 Espero ir agregando contenido para estudiantes de Quimica, Bioquimica y similares.
 El principal objetivo que tiene es complementar el resto de las iniciativas de la Universidad para lidiar con la cuarentena y medidas similares que nos ha impuesto la COVID19. En este caso, para darles temas complementarios para aprender cuando esten aburridas/os :-)
