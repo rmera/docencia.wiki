@@ -201,7 +201,10 @@ Si bien es sencillo, prefiero ponerlo en su propia pagina, para que esta no qued
 
 ## [Continuar leyendo sobre expresiones regulares](https://github.com/rmera/docencia/wiki/Awk_expresiones_regulares)
 
+
 ## Aplicaciones de Expresiones regulares en AWK
+
+[](#regex-awk)
 
 ### Eliminando correos electronicos de un documento (o de varios documentos!)
 
