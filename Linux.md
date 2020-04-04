@@ -4,7 +4,7 @@ Esta es una guia para el uso basico a intermedio de sistemas basados en Linux, c
 # Contenidos
 
 1. [Historia y caracteristicas basicas de sistemas UNIX](https://github.com/rmera/docencia/wiki/historia_linux)
-1. [Uso practico de Linux] (https://github.com/rmera/docencia/wiki/uso_practico_Linux)
+1. [Uso practico de Linux](https://github.com/rmera/docencia/wiki/uso_practico_Linux)
 
 ## Anexo
 
@@ -12,8 +12,8 @@ Esta es una guia para el uso basico a intermedio de sistemas basados en Linux, c
 
 Ordenados por nivel
 
-1. [Basico](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos_basicos)
-1. [intermedios](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos_intermedios)
+1. [Basico](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-basicos)
+1. [intermedios](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-intermedios)
 
 
 
