@@ -1,4 +1,4 @@
-# Breve resena del arbol de directorios (carpetas) 
+# El arbol de directorios (carpetas) 
 
 El árbol de directorios (carpetas, si se quiere)  UNIX es relativamente estándar, uno puede esperar que a grandes rasgos se mantenga no solo en las distintas distribuciones de Linux, si no también en otros UNIX.
 El directorio raiz se llama “/”, todos los otros directorios son sub-directorios de este. Si un directorio A es subdirectorio de un directorio B se dice que B es el padre de A. En UNIX, el simbolo / se usa para el directorio raiz y ademas para separar nombres de directorios, por ejemplo: /home/bin, el directorio bin es un subdirectorio de home, que es un subdirectorio del
