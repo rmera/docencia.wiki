@@ -22,15 +22,17 @@ El principal objetivo que tiene es complementar el resto de las iniciativas de l
 
 ## Sistema operativo Linux
 
-1. [Guia de uso basico a intermedio](https://github.com/rmera/docencia/wiki/Linux)
-   * [Historia y caracteristicas basicas de sistemas UNIX](https://github.com/rmera/docencia/wiki/historia_linux)
-   * [Uso practico de Linux](https://github.com/rmera/docencia/wiki/uso_practico_Linux)
-   * Anexo: [Comandos de UNIX/Linux de uso frecuente](https://github.com/rmera/docencia/wiki/comandos_Linux)
-       1. [Comandos basicos](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-basicos)
-       1. [Comandos intermedios](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-intermedios)
+* [Guia de uso basico a intermedio](https://github.com/rmera/docencia/wiki/Linux)
+   1. [Historia y caracteristicas basicas de sistemas UNIX](https://github.com/rmera/docencia/wiki/historia_linux)
+   2. [Uso practico de Linux](https://github.com/rmera/docencia/wiki/uso_practico_Linux)
+   3. Anexo: [Comandos de UNIX/Linux de uso frecuente](https://github.com/rmera/docencia/wiki/comandos_Linux)
+       * [Comandos basicos](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-basicos)
+       * [Comandos intermedios](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-intermedios)
 
 ##
 Copyright (c) Raul Mera A.
+
+*El autor dedica su esfuerzo a la larga vida del Ven. Khenpo Phuntzok Tenzin Rinpoche*
 
 **Todo el contenido de esta wiki está bajo una [Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/)**
 
