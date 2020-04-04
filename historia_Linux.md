@@ -5,7 +5,6 @@
 1. **Licencia**:  Cuando uno compra/obtiene un programa, al menos según la ley norteamericana, uno no lo compra realmente, si no que compra el derecho a usarlo y/o distribuirlo bajo ciertas condiciones. La licencia estipula esas condiciones. 
 
 1. **Open source (codigo abierto)/Free software (software libre)**:  Básicamente implican que el programa, documento u otra propiedad intelectual puede redistribuirse libremente, incluyendo la redistribucion de modificaciones o trabajos derivados (osea, un programa puede ser gratis, pero no open source, como el plugin de Flash para un navegador, u open source pero no gratis, aunque el mercado hace esto difícil).  Otras exigencias pueden existir como crédito al autor original, o exigir que cualquier trabajo derivado sea también open-source.
-
 Algunas licencias libres u open-source populares son la BSD, la GPL del proyecto GNU, y las licencias “Attribution” y  “Share-alike” the Creative Commons.
 
 1. **UNIX**: Familia de sistemas operativos similares, uno de cuyos miembros es Linux (tecnicamente, cualquier sistema operativo que implemente un estandar conocido como POSIX).
