@@ -20,6 +20,15 @@ El principal objetivo que tiene es complementar el resto de las iniciativas de l
  2. [Automatizando el proceso de archivos de texto con AWK](https://github.com/rmera/docencia/wiki/Programacion_basica_awk)
       * [Expresiones regulares](https://github.com/rmera/docencia/wiki/expresiones_regulares)
 
+## Sistema operativo Linux
+
+1. [Guia de uso basico a intermedio](https://github.com/rmera/docencia/wiki/Linux)
+   * [Historia y caracteristicas basicas de sistemas UNIX](https://github.com/rmera/docencia/wiki/historia_linux)
+   * [Uso practico de Linux](https://github.com/rmera/docencia/wiki/uso_practico_Linux)
+   * Anexo: [Comandos de UNIX/Linux de uso frecuente](https://github.com/rmera/docencia/wiki/comandos_Linux)
+       1. [Comandos basicos](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-basicos)
+       1. [Comandos intermedios](https://github.com/rmera/docencia/wiki/comandos_Linux#comandos-intermedios)
+
 ##
 Copyright (c) Raul Mera A.
 
