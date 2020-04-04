@@ -1,4 +1,4 @@
-Esta es una guia para el uso basico a intermedio de sistemas basados en Linux, con algunos detalles de administracion.
+Esta es una guia para el uso basico a intermedio de sistemas basados en Linux, con algunos detalles de administracion. Existe desde hace varios anios como una guia utilizada al interior de mi grupo de investigacion, pero, considerando la necesidad de contar con el mayor numero de recursos de aprendizaje disponibles, ha sido formateada en Markdown y puesta a disponibilidad general en esta wiki.
 
 
 # Contenidos
