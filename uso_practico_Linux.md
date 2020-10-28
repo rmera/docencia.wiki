@@ -77,19 +77,21 @@ El operador \< es equivalente, pero redirige la entrada estándar.  Si un progra
 
 Las pipelines o tuberías son otra forma de redirigir input/output. En este caso, lo que hacemos es comunicar dos programas, de forma que la salida de uno sea la entrada del otro. Por ejemplo, el comando ls muestra el contenido de un directorio. Que ocurre si el directorio contiene demasiados archivos como para que quepan en la pantalla? Una opción es redirigir la salida de ls a un programa que nos permita ver el texto de manera más simple, como el comando less. Esto se hace con una tubería que “conecta” ambos programas. El simbolo de tubería o pipeline es “|”
 
-* ls | less  
-
+```
+ls | less  
+```
 
 como no le estamos entregando argumentos a less, mostrara lo que venga por la entrada estándar. Mediante la tubería, reemplazamos la entrada estandar que entregamos a less por la salida de ls. 
 
-
-* ls | wc 
-
+```
+ls | wc 
+```
  
 
 Nos entregará el número de palabras en la salida de ls, que (si cada directorio tiene una palabra) equivaldrá al número de directorios.
 
- * cat *archivo1 archivo2 archivo3* | wc 
+
+* cat *archivo1 archivo2 archivo3* | wc 
 
 contará las palabras totales en los tres archivos dados a cat.
 
@@ -105,9 +107,11 @@ Un simbolo de la shell que puede ser útil es “&” que sirve para ejecutar un
 
 Como hemos visto, la shell proporciona varias herramientas para facilitar nuestro trabajo (tuberias, redireccion). Otra herramienta importante son las variables de la shell. Una variable  es un espacio en la memoria ligado a un nombre (el nombre de la variable) que contiene un valor.  Por convencion, los nombres de variables de shell se escriben con mayusculas. Por ejemplo:  
 
-* NUMERO=2  
+```
+export NUMERO=42  
+```
 
-crea una variable llamada NUMERO que contiene el valor 2.  Si escribimos el signo dolar antes del nombre de una variable, la shell sustituira el nombre (y el signo dolar) por el valor de la variable. 
+crea una variable llamada NUMERO que contiene el valor 42.  Si escribimos el signo dolar antes del nombre de una variable, la shell sustituira el nombre (y el signo dolar) por el valor de la variable. 
 
 En el siguiente ejemplo:   
 
@@ -120,8 +124,9 @@ less $FILE
 El comando less nos mostrara el contenido de archivo.txt.
 El comando “export” no es necesario para definir una variable, uno podria simplemente hacer
 
-* FILE= *archivo.txt*
-
+```
+FILE= *archivo.txt*
+```
 Sin embargo, export permite que cualquier programa lanzado desde la shell tenga acceso a la variable. Esto es muchas veces necesario y es aconsejable siempre usar “export” salvo que 
 se quiera expresamente lograr el efecto contrario.
 
