@@ -62,7 +62,7 @@ Si se utiliza
 
 * ls 2\> *archivo.txt* 
 
-la salida estandar no sera redirigida, pero el error estandar se redirigira a archivo.txt. Considere un comando que espera imprima un gran numero de errores que Ud. puede ignorar, pero que dificultan la leida de la salida del programa. En ese caso es posible escribir: “ 
+la salida estandar no sera redirigida, pero el error estandar se redirigira a archivo.txt. Considere un comando que espera imprima un gran numero de errores que Ud. puede ignorar, pero que dificultan la lectura de la salida del programa. En ese caso es posible escribir: “ 
 
 * *programa* 2\> /dev/null
 
